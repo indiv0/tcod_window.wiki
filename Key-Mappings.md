@@ -124,10 +124,12 @@ However, if you would like a quick summary, here is the list of `Piston` keycode
     * Asterisk
     * LeftParen
     * RightParen
+
 * Confirmed not working (currently `TCOD` has no support for differentating between "left" and "right" versions of keys)
     * RShift
     * RAlt
     * RCtrl
+
 * Untested
     * NumPadEquals
     * NumPadPeriod
