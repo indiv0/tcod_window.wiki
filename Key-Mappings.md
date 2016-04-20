@@ -1,6 +1,8 @@
 In order to properly respond to `TCOD` events, we must map `tcod` keys to `pistoncore-input` keys.
 For this, we have the `tcod_map_key` function.
 
+If you believe this list is outdated, or have some information regarding the "Untested" key codes, please [open an issue][create_issue]!
+
 The list of supported keycodes changes over time, and the latest status can be found by checking [src/lib.rs][lib.rs].
 However, if you would like a quick summary, here is the list of `Piston` keycodes and whether or not their `TCOD` equivalent is supported:
 
@@ -245,8 +247,6 @@ However, if you would like a quick summary, here is the list of `Piston` keycode
     * KbdIllumUp
     * Eject
     * Sleep
-
-If you believe this list is outdated, or have some information regarding the "Status unknown" key codes, please [open an issue][create_issue]!
 
 [create_issue]: https://github.com/indiv0/tcod_window/issues/new
 [lib.rs]: https://github.com/indiv0/tcod_window/blob/master/src/lib.rs
